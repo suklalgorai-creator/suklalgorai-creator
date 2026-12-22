@@ -74,7 +74,7 @@
       </div>
     </td>
     <td width="50%" valign="top">
-      <h3 align="left">✈️ <a href="https://tourandtravelsweb.netlify.app">Tour & Travels</a></h3>
+      <h3 align="left">✈️ <a href="https://bajramgtourandtravels.in">Tour & Travels</a></h3>
       <p align="left">Dynamic travel agency client websites (Maa Amba, Bajrang Travels) showcasing tour packages, responsive galleries, and booking workflows.</p>
       <div align="left">
         <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" />
