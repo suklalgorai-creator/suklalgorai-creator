@@ -30,7 +30,6 @@
       <p align="center">An offline-first attendance tracker supporting Subject-wise and Day-wise modes, smart target &amp; safe-bunk calculations, holiday tracking, PDF reports, and optional cloud sync.</p>
       <div align="center">
         <a href="https://github.com/suklalgorai-creator/attendwise-releases/releases/latest"><img src="https://img.shields.io/badge/Download_APK-Latest_Release-3DDC84?style=flat&logo=android&logoColor=white" alt="Download APK" /></a>
-        <a href="https://attendance-tracker-suklal.vercel.app"><img src="https://img.shields.io/badge/Web_App-Launch-7289DA?style=flat&logo=googlechrome&logoColor=white" alt="Web App" /></a>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" />
         <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black" />
       </div>
