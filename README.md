@@ -11,7 +11,7 @@
 
 *A curious problem-solver doing Frontend Development, with a strong hunger for learning new technologies.* <br>
 *I believe in building software that tackles real-life problems and improves our daily lives.* <br>
-*Currently focused on creating impactful tools like **ReelCount**, **Focus Guard**, and **StudyFlow**.*
+*Currently focused on creating impactful tools like **AttendWise**, **Focus Guard**, and **StudyFlow**.*
 
 **Let's Connect:**<br>
 <a href="mailto:youremail@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
@@ -24,6 +24,18 @@
 ### 🚀 Featured Projects
 
 <table bordercolor="#30363d">
+  <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center">🎓 <a href="https://github.com/suklalgorai-creator/attendwise-releases">AttendWise — College Attendance Tracker</a></h3>
+      <p align="center">An offline-first attendance tracker supporting Subject-wise and Day-wise modes, smart target &amp; safe-bunk calculations, holiday tracking, PDF reports, and optional cloud sync.</p>
+      <div align="center">
+        <a href="https://github.com/suklalgorai-creator/attendwise-releases/releases/latest"><img src="https://img.shields.io/badge/Download_APK-Latest_Release-3DDC84?style=flat&logo=android&logoColor=white" alt="Download APK" /></a>
+        <a href="https://attendance-tracker-suklal.vercel.app"><img src="https://img.shields.io/badge/Web_App-Launch-7289DA?style=flat&logo=googlechrome&logoColor=white" alt="Web App" /></a>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" />
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black" />
+      </div>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3 align="left">📱 <a href="#">ReelCount</a></h3>
@@ -102,8 +114,8 @@
 ### 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,python,react,nextjs,bootstrap,tailwind" /><br>
-  <img src="https://skillicons.dev/icons?i=java,androidstudio,git,github,figma,vscode,supabase" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,js,ts,react,nextjs,vite,tailwind,html,css" /><br>
+  <img src="https://skillicons.dev/icons?i=firebase,supabase,nodejs,vercel,githubactions,androidstudio,git,github,figma,vscode" />
 </p>
 
 ---
