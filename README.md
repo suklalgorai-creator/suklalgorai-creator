@@ -1,24 +1,24 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg?v=1">
-  <source media="(prefers-color-scheme: light)" srcset="header-light.svg?v=1">
-  <img alt="Suklal Gorai — Web & Mobile App Builder" src="header-dark.svg?v=1" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="header-light.svg?v=2">
+  <img alt="Suklal Gorai — Web & Mobile App Builder" src="header-dark.svg?v=2" width="100%" />
 </picture>
 
 <br/>
 
 <p>
-  <img src="https://img.shields.io/badge/B.Tech_CSE-NSU_Jamshedpur-7289DA?style=flat-square" alt="B.Tech CSE" />
-  <img src="https://img.shields.io/badge/Role-Web_%26_Mobile_Builder-8B5CF6?style=flat-square" alt="Web & Mobile Builder" />
-  <img src="https://img.shields.io/badge/Status-Open_for_Client_%26_Collab-10B981?style=flat-square" alt="Open for collab" />
+  <img src="https://img.shields.io/badge/B.Tech_CSE-NSU-7289DA?style=flat-square" alt="B.Tech CSE" />
+  <img src="https://img.shields.io/badge/Web_%26_Mobile-Builder-8B5CF6?style=flat-square" alt="Web & Mobile Builder" />
+  <img src="https://img.shields.io/badge/Open_for-Collab-10B981?style=flat-square" alt="Open for collab" />
   <img src="https://komarev.com/ghpvc/?username=suklalgorai-creator&color=282a36&style=flat-square&label=Views" alt="Profile Views" />
 </p>
 
-*I build practical software that solves everyday problems — from offline-first Android apps to fast, responsive client websites.*
+*I build practical software that solves everyday problems — from offline-first Android apps to fast client websites.*
 
 <p>
-  <a href="https://suklalgorai-creator.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://suklalgorai-creator.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/suklal-gorai-7ab4533b0"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:suklalgorai@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://instagram.com/suklal_gorai"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
@@ -55,9 +55,9 @@
       <h3 align="left">🛡️ <a href="https://github.com/suklalgorai-creator/Focus-Guard">Focus Guard</a></h3>
       <p align="left">Multi-layered Android app blocker using adaptive friction, forced delays, and cognitive tasks to curb phone addiction.</p>
       <div align="left">
+        <img src="https://img.shields.io/badge/Status-Under_Development-F59E0B?style=flat-square" alt="Under Development" />
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
         <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
-        <img src="https://img.shields.io/badge/Open_Source-0F172A?style=flat-square" alt="Open Source" />
       </div>
     </td>
     <td width="50%" valign="top">
